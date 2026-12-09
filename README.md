@@ -31,7 +31,7 @@ Image-goal visual navigation requires predicting navigation trajectories toward 
 ## Citation
 
 ```bibtex
-@article{dong2026fawn,
+@misc{dong2026fawn,
   title  = {FAWN: Future-Aligned World-Model Navigation},
   author = {Dong, Shunmei and Tarantelli, Kristjan Jurij and Ferrari, Simone and Grisetti, Giorgio and Di Giammarino, Luca},
   year   = {2026}
