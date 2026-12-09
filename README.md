@@ -20,9 +20,9 @@ Code coming soon.
 
 <br>
 
-<p align="center"><img src="docs/assets/teaser.jpg" alt="What the robot sees, where it is from start to goal, and the goal image, in a Matterport3D home." width="100%"></p>
+<p align="center"><img src="docs/assets/teaser.gif" alt="FAWN re-plans in a Matterport3D home: at each step it imagines eight future latent states, decodes one waypoint from each, and drives to the third waypoint." width="100%"></p>
 
-**FAWN predicts navigation waypoints directly from future latent visual states.** It generates no images and searches no candidate paths. Left: the robot's view. Middle: an illustrative path in a Matterport3D home. Right: the goal image.
+**FAWN predicts navigation waypoints directly from future latent visual states.** It generates no images and searches no candidate paths. At each step it imagines eight future latent states, decodes one waypoint from each, drives to the third waypoint, and re-plans.
 
 ## Abstract
 
