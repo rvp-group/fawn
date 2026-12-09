@@ -14,15 +14,15 @@ Sapienza University of Rome
 
 <br>
 
-Code coming soon.
+Code and pretrained checkpoints coming soon.
 
 </div>
 
 <br>
 
-<p align="center"><img src="docs/assets/teaser.gif" alt="FAWN re-plans in a Matterport3D home: at each step it imagines eight future latent states, decodes one waypoint from each, and drives to the third waypoint." width="100%"></p>
+<p align="center"><img src="docs/assets/teaser.jpg" alt="FAWN in a Matterport3D home: from the last four views and a goal image, a goal-conditioned world model predicts future latent states, which are decoded into waypoints; the robot drives to the third waypoint and re-plans." width="100%"></p>
 
-**FAWN predicts navigation waypoints directly from future latent visual states.** It generates no images and searches no candidate paths. At each step it imagines eight future latent states, decodes one waypoint from each, drives to the third waypoint, and re-plans.
+**FAWN predicts navigation waypoints directly from future latent visual states.** From recent observations and a goal image, a goal-conditioned world model predicts future latent states, which are decoded into waypoints. The robot drives only to the third predicted waypoint, then uses its new observation to re-plan.
 
 ## Abstract
 
