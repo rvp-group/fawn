@@ -10,7 +10,7 @@ Sapienza University of Rome
 
 <br>
 
-<a href="https://rvp-group.github.io/fawn/#mp3d"><img src="https://img.shields.io/badge/Interactive_demo-1F4F86?style=for-the-badge" alt="Interactive demo"></a>&nbsp;&nbsp;<a href="https://rvp-group.github.io/fawn/"><img src="https://img.shields.io/badge/Project_page-1E1E1E?style=for-the-badge" alt="Project page"></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/arXiv-coming_soon-B31B1B?style=for-the-badge" alt="arXiv coming soon">
+<a href="https://rvp-group.github.io/fawn/#mp3d"><img src="https://img.shields.io/badge/Interactive_demo-1F4F86?style=for-the-badge" alt="Interactive demo"></a>&nbsp;&nbsp;<a href="https://rvp-group.github.io/fawn/"><img src="https://img.shields.io/badge/Project_page-1E1E1E?style=for-the-badge" alt="Project page"></a>&nbsp;&nbsp;<a href="https://arxiv.org/abs/2612.14854"><img src="https://img.shields.io/badge/arXiv-2612.14854-B31B1B?style=for-the-badge" alt="arXiv 2612.14854"></a>
 
 <br>
 
@@ -32,8 +32,11 @@ Image-goal visual navigation requires predicting navigation trajectories toward 
 
 ```bibtex
 @misc{dong2026fawn,
-  title  = {FAWN: Future-Aligned World-Model Navigation},
-  author = {Dong, Shunmei and Tarantelli, Kristjan Jurij and Ferrari, Simone and Grisetti, Giorgio and Di Giammarino, Luca},
-  year   = {2026}
+  title         = {FAWN: Future-Aligned World-Model Navigation},
+  author        = {Dong, Shunmei and Tarantelli, Kristjan Jurij and Ferrari, Simone and Grisetti, Giorgio and Di Giammarino, Luca},
+  year          = {2026},
+  eprint        = {2612.14854},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
